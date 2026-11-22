@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-Outfit: var(--font-outfit), sans-serif;
+  --font-Ovo: var(--font-ovo), serif;
+
+  --color-lightHover: #fcf4ff;
+  --color-darkHover: #2a004a;
+  --color-darkTheme: #11001f;
+
+  --shadow-hard: 4px 4px 0 #000;
+  --shadow-hard-white: 4px 4px 0 #fff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+#top,
+#about,
+#services,
+#work,
+#contact {
+  scroll-margin-top: 80px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Work section */
+.work-text {
+  font-family: var(--font-outfit), sans-serif;
+  line-height: 1.4;
+}
+
+.send-btn {
+  box-shadow: 2px 2px 0 #000;
+  background-color: #fff;
+  flex-shrink: 0;
+}
+
+.work-card:hover .send-btn,
+.work-card:active .send-btn {
+  background-color: #b1e946;
+}
+
+.work-card:hover .work-label,
+.work-card:active .work-label {
+  bottom: 1.75rem;
 }
