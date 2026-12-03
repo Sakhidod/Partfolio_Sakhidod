@@ -29,7 +29,7 @@ const Header = () => {
         whileInView={{ y: 0, opacity: 1}}
         transition={{ duration: 0.8 ,delay: 0.5}}
         className='text-3xl sm:text-5xl lg:text-[52px] font-Ovo'>
-            front & back web developer based in Tajikistan</motion.h1>
+            front & back web developer based in Budapest</motion.h1>
 
         <motion.p 
         initial={{ opacity: 0}}
